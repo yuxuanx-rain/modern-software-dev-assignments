@@ -58,4 +58,10 @@ Both runs made 13 model requests and passed every category and report figure. Th
 
 ## Part III: Graded Submissions
 
-The first Gradescope Autograder submission is pending. The results above are local starter runs. I will add the held-out repair, impact, pass status, cost, and comparison after the graded run.
+| Submission | Repair | Impact | Passed? | Cost | What changed before it |
+| --- | ---: | ---: | --- | ---: | --- |
+| 1 | 1.00 | 1.00 | Yes | $0.1732 | Submitted the guided Terra configuration tested in Part II. |
+
+The held-out run earned **70/70** on Gradescope. It passed 17/17 incident scenarios, 51/51 regression scenarios, and 8/8 compatibility scenarios. It exited normally in 183.8 seconds and made 32 model requests.
+
+**Starter incident versus held-out incident.** Both correctness scores carried over from the two starter runs. The held-out run took 183.8 seconds versus a 122.5-second starter average, and its cost rose from $0.0801 on average to $0.1732. Gradescope recorded 32 model requests versus 13 in each guided starter run. The additional calls and larger metered token totals account for the increased cost. The held-out run still finished comfortably under the time limit and earned the full 35 cost points. This is one graded run, so it establishes the outcome of this submission and leaves run-to-run variation on the held-out incident unmeasured. [Gradescope results](https://www.gradescope.com/courses/1396510/assignments/9065912/submissions/452038026)
